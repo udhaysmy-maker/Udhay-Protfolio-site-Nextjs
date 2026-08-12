@@ -24,7 +24,7 @@ export const PBW_HERO = {
     "A premium educational website designed to strengthen PB Art Academy's digital presence and increase student enquiries.",
   shot: {
     src: `${IMG_DIR}/hero-home.png` as string | undefined,
-    alt: "PB Art Academy homepage hero — Where Creativity Comes to Life",
+    alt: "PB Art Academy homepage hero section— Where Creativity Comes to Life",
     caption: "Homepage — hero section",
   },
 };
