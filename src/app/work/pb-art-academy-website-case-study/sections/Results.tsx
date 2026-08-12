@@ -1,0 +1,35 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { PBW_RESULTS } from "@/data/pbArtAcademyWebsite";
+import { SectionHeader, IconTile } from "../ui/Section";
+
+export default function Results() {
+  return (
+    <section className="relative py-20 md:py-28">
+      <div className="mx-auto max-w-6xl px-6 md:px-10">
+        <SectionHeader
+          kicker="Results"
+          title="What the site actually changed."
+          subtitle="Qualitative, honest outcomes — not invented percentages."
+        />
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {PBW_RESULTS.map((r, i) => (
+            <motion.div
+              key={r.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.5, delay: (i % 3) * 0.06 }}
+              className="group rounded-2xl glass p-5 transition-colors duration-300 hover:border-white/[0.18]"
+            >
+              <IconTile icon={r.icon} className="transition-colors duration-300 group-hover:text-cyan-300" />
+              <h3 className="mt-4 text-[15px] font-medium text-white">{r.title}</h3>
+              <p className="mt-2 text-[13.5px] leading-relaxed text-zinc-400">{r.desc}</p>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

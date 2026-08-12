@@ -1,0 +1,22 @@
+import type { MetadataRoute } from "next";
+import { BRAND, PROJECTS } from "@/data/portfolio";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
+
+  return [
+    { url: `${BRAND.url}/`, lastModified: now, changeFrequency: "weekly", priority: 1 },
+    { url: `${BRAND.url}/services`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BRAND.url}/work/pb-art-academy-case-study`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BRAND.url}/work/pb-art-academy-website-case-study`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BRAND.url}/work/artistry-by-mridhula-case-study`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BRAND.url}/work/mitroo-case-study`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BRAND.url}/work/simple-billing-case-study`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    ...PROJECTS.filter((p) => !p.caseStudyUrl).map((p) => ({
+      url: `${BRAND.url}/work/${p.id}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+  ];
+}
