@@ -10,7 +10,7 @@ export default function Loader({ done }: { done: boolean }) {
       {!done && (
         <motion.div
           initial={{ opacity: 1 }}
-          exit={{ opacity: 0, transition: { duration: 0.6 } }}
+          exit={{ opacity: 0, transition: { duration: 0.3 } }}
           className="fixed inset-0 z-[100] bg-[#030303] flex items-center justify-center overflow-hidden"
           data-testid="loader"
         >

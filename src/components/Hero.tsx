@@ -72,15 +72,12 @@ export default function Hero() {
           ))}
         </h1>
 
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.9, duration: 0.7 }}
+        <p
           className="mt-8 max-w-2xl text-lg text-zinc-400 leading-relaxed"
           data-testid="hero-subtitle"
         >
           {BRAND.subtitle}
-        </motion.p>
+        </p>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}

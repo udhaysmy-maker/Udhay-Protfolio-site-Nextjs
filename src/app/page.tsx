@@ -39,7 +39,7 @@ const faqJsonLd = {
 
 export default function Home() {
   const [cmdOpen, setCmdOpen] = useState(false);
-  const loaded = useLoader(1400);
+  const loaded = useLoader(150);
 
   return (
     <div className="App noise">
