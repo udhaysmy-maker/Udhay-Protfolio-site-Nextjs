@@ -19,12 +19,21 @@ export async function generateMetadata({
     title: `${project.name} — Case Study`,
     description: project.solution,
     alternates: { canonical: `/work/${project.id}` },
+    // These are concept/placeholder entries (no dedicated, source-verified case
+    // study). Keep them reachable for visitors but out of search/AI indexes so
+    // they're never presented as verified client work or real metrics.
+    robots: { index: false, follow: true },
     openGraph: {
       title: `${project.name} — Case Study — ${BRAND.name}`,
       description: project.solution,
       url: `/work/${project.id}`,
       type: "article",
       images: [{ url: project.image }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${project.name} — Case Study — ${BRAND.name}`,
+      description: project.solution,
     },
   };
 }

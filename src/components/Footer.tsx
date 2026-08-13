@@ -9,6 +9,9 @@ export default function Footer() {
   const pathname = usePathname();
   const isHome = pathname === "/";
   const resolveHref = (href: string) => (href.startsWith("#") && !isHome ? `/${href}` : href);
+  // The footer's "Work" item points to the dedicated /work case-study hub rather
+  // than the homepage's #work section — intentionally different from the header Nav.
+  const footerNavHref = (href: string) => (href === "#work" ? "/work" : resolveHref(href));
 
   return (
     <footer className="relative pt-28 pb-16 border-t border-white/[0.06] overflow-hidden" data-testid="site-footer">
@@ -40,7 +43,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               {NAV_LINKS.map((n) => (
                 <li key={n.href}>
-                  <a href={resolveHref(n.href)} className="text-zinc-400 hover:text-white transition-colors" data-testid={`footer-nav-${n.label.toLowerCase()}`}>
+                  <a href={footerNavHref(n.href)} className="text-zinc-400 hover:text-white transition-colors" data-testid={`footer-nav-${n.label.toLowerCase()}`}>
                     {n.label}
                   </a>
                 </li>

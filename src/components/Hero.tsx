@@ -53,7 +53,7 @@ export default function Hero() {
 
         {/* Kinetic headline */}
         <h1 className="text-[clamp(1.875rem,8.3vw,6rem)] lg:text-[clamp(2.75rem,5vw,4.75rem)] xl:text-[clamp(2.75rem,5.2vw,5.5rem)] font-medium tighter leading-[0.95] max-w-6xl lg:max-w-xl xl:max-w-2xl text-white">
-          {["Building Websites, Mobile Apps &", "AI Software", "That Grow Businesses."].map((t, i) => (
+          {["Building AI Software,", "Websites & Mobile Apps", "That Grow Businesses."].map((t, i) => (
             <span key={i} className="reveal-mask">
               <motion.span
                 custom={i}
@@ -62,7 +62,7 @@ export default function Hero() {
                 variants={line}
                 className="block will-change-transform"
               >
-                {i === 1 ? (
+                {i === 0 ? (
                   <span className="text-gradient-indigo-cyan">{t}</span>
                 ) : (
                   t

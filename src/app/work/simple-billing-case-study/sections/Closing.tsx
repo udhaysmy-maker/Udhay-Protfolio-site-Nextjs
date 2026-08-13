@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { SB_CLOSING } from "@/data/simpleBilling";
 import { Prose } from "../ui/Section";
+import RelatedCaseStudies from "@/components/RelatedCaseStudies";
 
 export default function Closing() {
   return (
@@ -42,6 +43,8 @@ export default function Closing() {
             <ArrowUpRight size={16} strokeWidth={1.9} />
           </Link>
         </motion.div>
+
+        <RelatedCaseStudies currentId="simple-billing-case-study" />
       </div>
     </section>
   );

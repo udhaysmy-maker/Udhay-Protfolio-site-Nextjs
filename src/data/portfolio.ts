@@ -1,7 +1,7 @@
 export const BRAND = {
   name: "Udhaya Kumar SK",
   short: "UK",
-  url: "https://udhayakumar.dev",
+  url: "https://udhayakumarsk.in",
   roles: ["AI Software Engineer", "Full Stack Engineer", "Cloud Architect", "Digital Solutions Partner"],
   tagline: "Building digital products that grow businesses.",
   subtitle:

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { KARPI_CLOSING } from "@/data/karpi";
 import { Prose } from "../ui/Section";
+import RelatedCaseStudies from "@/components/RelatedCaseStudies";
 
 export default function Closing() {
   return (
@@ -42,6 +43,8 @@ export default function Closing() {
             <ArrowUpRight size={16} strokeWidth={1.9} />
           </Link>
         </motion.div>
+
+        <RelatedCaseStudies currentId="karpi-case-study" />
       </div>
     </section>
   );

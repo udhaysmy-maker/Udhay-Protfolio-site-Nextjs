@@ -24,6 +24,18 @@ import CommandMenu from "@/components/CommandMenu";
 import { BackToTop, FloatingContact } from "@/components/Floaters";
 import Loader, { useLoader } from "@/components/Loader";
 import { Toaster } from "@/components/ui/sonner";
+import { FAQ } from "@/data/portfolio";
+import { JsonLd } from "@/lib/structuredData";
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQ.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
 export default function Home() {
   const [cmdOpen, setCmdOpen] = useState(false);
@@ -31,6 +43,7 @@ export default function Home() {
 
   return (
     <div className="App noise">
+      <JsonLd data={faqJsonLd} />
       <Loader done={loaded} />
       <SmoothScroll>
         <CustomCursor />

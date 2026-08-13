@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { MIT_CLOSING } from "@/data/mitroo";
 import { Prose } from "../ui/Section";
+import RelatedCaseStudies from "@/components/RelatedCaseStudies";
 
 export default function Conclusion() {
   return (
@@ -42,6 +43,8 @@ export default function Conclusion() {
             <ArrowUpRight size={16} strokeWidth={1.9} />
           </Link>
         </motion.div>
+
+        <RelatedCaseStudies currentId="mitroo-case-study" />
       </div>
     </section>
   );

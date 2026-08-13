@@ -89,6 +89,15 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": `${BRAND.url}/#website`,
+      name: BRAND.name,
+      url: BRAND.url,
+      description: BRAND.subtitle,
+      publisher: { "@id": `${BRAND.url}/#person` },
+      inLanguage: "en-US",
+    },
+    {
       "@type": "ProfessionalService",
       "@id": `${BRAND.url}/#business`,
       name: BRAND.name,
