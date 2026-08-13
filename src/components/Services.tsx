@@ -1,10 +1,37 @@
 "use client";
 
 import { motion } from "framer-motion";
-import * as Icons from "lucide-react";
+import {
+  Building2,
+  ShoppingCart,
+  LayoutDashboard,
+  Smartphone,
+  Brain,
+  Bot,
+  Layers,
+  CloudCog,
+  GitBranch,
+  Plug,
+  LifeBuoy,
+  Circle,
+  ArrowUpRight,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { ArrowUpRight } from "lucide-react";
 import { SERVICES } from "@/data/portfolio";
+
+const ICON_MAP = {
+  Building2,
+  ShoppingCart,
+  LayoutDashboard,
+  Smartphone,
+  Brain,
+  Bot,
+  Layers,
+  CloudCog,
+  GitBranch,
+  Plug,
+  LifeBuoy,
+};
 
 export default function Services() {
   return (
@@ -25,7 +52,7 @@ export default function Services() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {SERVICES.map((s, i) => {
-            const Icon = (Icons[s.icon as keyof typeof Icons] as LucideIcon) || Icons.Circle;
+            const Icon = (ICON_MAP[s.icon as keyof typeof ICON_MAP] as LucideIcon) || Circle;
             return (
               <motion.div
                 key={s.name}
@@ -51,7 +78,7 @@ export default function Services() {
                 </div>
                 <div className="relative mt-6 flex items-center justify-between text-[10px] mono uppercase tracking-[0.24em] text-zinc-400 group-hover:text-white transition-colors">
                   <span>Service · {String(i + 1).padStart(2, "0")}</span>
-                  <Icons.ArrowUpRight size={13} strokeWidth={1.6} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                  <ArrowUpRight size={13} strokeWidth={1.6} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                 </div>
               </motion.div>
             );

@@ -1,9 +1,34 @@
 "use client";
 
 import { motion } from "framer-motion";
-import * as Icons from "lucide-react";
+import {
+  GraduationCap,
+  HeartPulse,
+  Factory,
+  ShoppingBag,
+  UtensilsCrossed,
+  BedDouble,
+  HardHat,
+  Home,
+  Rocket,
+  Building2,
+  Sparkle,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { INDUSTRIES } from "@/data/portfolio";
+
+const ICON_MAP = {
+  GraduationCap,
+  HeartPulse,
+  Factory,
+  ShoppingBag,
+  UtensilsCrossed,
+  BedDouble,
+  HardHat,
+  Home,
+  Rocket,
+  Building2,
+};
 
 export default function Industries() {
   return (
@@ -18,7 +43,7 @@ export default function Industries() {
 
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
           {INDUSTRIES.map((ind, i) => {
-            const Icon = (Icons[ind.icon as keyof typeof Icons] as LucideIcon) || Icons.Sparkle;
+            const Icon = (ICON_MAP[ind.icon as keyof typeof ICON_MAP] as LucideIcon) || Sparkle;
             return (
               <motion.div
                 key={ind.name}

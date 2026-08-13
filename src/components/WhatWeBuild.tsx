@@ -1,9 +1,32 @@
 "use client";
 
 import { motion } from "framer-motion";
-import * as Icons from "lucide-react";
+import {
+  Building2,
+  Rocket,
+  ShoppingCart,
+  Smartphone,
+  Layers,
+  Brain,
+  GraduationCap,
+  Building,
+  CloudCog,
+  Circle,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { WHAT_WE_BUILD } from "@/data/portfolio";
+
+const ICON_MAP = {
+  Building2,
+  Rocket,
+  ShoppingCart,
+  Smartphone,
+  Layers,
+  Brain,
+  GraduationCap,
+  Building,
+  CloudCog,
+};
 
 export default function WhatWeBuild() {
   return (
@@ -22,7 +45,7 @@ export default function WhatWeBuild() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {WHAT_WE_BUILD.map((s, i) => {
-            const Icon = (Icons[s.icon as keyof typeof Icons] as LucideIcon) || Icons.Circle;
+            const Icon = (ICON_MAP[s.icon as keyof typeof ICON_MAP] as LucideIcon) || Circle;
             return (
               <motion.div
                 key={s.name}

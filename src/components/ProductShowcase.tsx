@@ -4,9 +4,54 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import * as Icons from "lucide-react";
+import {
+  Layers,
+  Briefcase,
+  Globe,
+  Palette,
+  Smartphone,
+  Receipt,
+  GraduationCap,
+  ActivitySquare,
+  Hexagon,
+  Server,
+  Cloud,
+  Box,
+  Database,
+  Braces,
+  Brain,
+  CloudCog,
+  Sparkle,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  ArrowUpRight,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { PRODUCT_SHOWCASE, SHOWCASE_TECH_BADGES } from "@/data/portfolio";
+
+const PRODUCT_ICON_MAP = {
+  Layers,
+  Briefcase,
+  Globe,
+  Palette,
+  Smartphone,
+  Receipt,
+  GraduationCap,
+  ActivitySquare,
+};
+
+const BADGE_ICON_MAP = {
+  Hexagon,
+  Server,
+  Cloud,
+  Box,
+  Database,
+  Smartphone,
+  Braces,
+  Brain,
+  CloudCog,
+};
 
 const AUTOPLAY_MS = 5000;
 
@@ -26,7 +71,7 @@ export default function ProductShowcase() {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const slide = PRODUCT_SHOWCASE[index];
-  const Icon = (Icons[slide.icon as keyof typeof Icons] as LucideIcon) || Icons.Layers;
+  const Icon = (PRODUCT_ICON_MAP[slide.icon as keyof typeof PRODUCT_ICON_MAP] as LucideIcon) || Layers;
 
   useEffect(() => {
     if (paused) return;
@@ -54,7 +99,7 @@ export default function ProductShowcase() {
 
       {/* floating technology badges */}
       {SHOWCASE_TECH_BADGES.map((badge, i) => {
-        const BadgeIcon = (Icons[badge.icon as keyof typeof Icons] as LucideIcon) || Icons.Sparkle;
+        const BadgeIcon = (BADGE_ICON_MAP[badge.icon as keyof typeof BADGE_ICON_MAP] as LucideIcon) || Sparkle;
         return (
           <motion.div
             key={badge.label}
@@ -185,7 +230,7 @@ export default function ProductShowcase() {
                       className="absolute bottom-4 left-4 flex items-center gap-2 glass-strong rounded-full pl-2 pr-3 py-1.5"
                     >
                       <span className="w-4 h-4 rounded-full bg-emerald-500/20 grid place-items-center text-emerald-400">
-                        <Icons.Check size={10} strokeWidth={2.5} />
+                        <Check size={10} strokeWidth={2.5} />
                       </span>
                       <span className="text-[11px] text-zinc-300 whitespace-nowrap">{slide.event}</span>
                     </motion.div>
@@ -195,7 +240,7 @@ export default function ProductShowcase() {
                       <div className="absolute inset-0 z-10 flex items-center justify-center bg-black/50 opacity-0 transition-opacity duration-300 group-hover/body:opacity-100">
                         <span className="inline-flex items-center gap-1.5 rounded-full glass-strong px-4 py-2 text-[12px] mono text-white">
                           View case study
-                          <Icons.ArrowUpRight size={13} strokeWidth={2} />
+                          <ArrowUpRight size={13} strokeWidth={2} />
                         </span>
                       </div>
                     )}
@@ -242,7 +287,7 @@ export default function ProductShowcase() {
               data-testid="showcase-prev"
               className="w-7 h-7 rounded-full grid place-items-center text-zinc-500 hover:text-white hover:bg-white/[0.06] transition-colors"
             >
-              <Icons.ChevronLeft size={14} strokeWidth={1.8} />
+              <ChevronLeft size={14} strokeWidth={1.8} />
             </button>
             <div className="flex items-center gap-1.5">
               {PRODUCT_SHOWCASE.map((s, i) => (
@@ -263,7 +308,7 @@ export default function ProductShowcase() {
               data-testid="showcase-next"
               className="w-7 h-7 rounded-full grid place-items-center text-zinc-500 hover:text-white hover:bg-white/[0.06] transition-colors"
             >
-              <Icons.ChevronRight size={14} strokeWidth={1.8} />
+              <ChevronRight size={14} strokeWidth={1.8} />
             </button>
           </div>
         </div>

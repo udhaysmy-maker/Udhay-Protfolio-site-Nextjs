@@ -1,9 +1,36 @@
 "use client";
 
 import { motion } from "framer-motion";
-import * as Icons from "lucide-react";
+import {
+  Zap,
+  Sparkles,
+  Lock,
+  Search,
+  Smartphone,
+  Cloud,
+  TrendingUp,
+  Handshake,
+  ShieldCheck,
+  Code2,
+  Award,
+  Sparkle,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { WHY_ME } from "@/data/portfolio";
+
+const ICON_MAP = {
+  Zap,
+  Sparkles,
+  Lock,
+  Search,
+  Smartphone,
+  Cloud,
+  TrendingUp,
+  Handshake,
+  ShieldCheck,
+  Code2,
+  Award,
+};
 
 export default function WhyMe() {
   return (
@@ -18,7 +45,7 @@ export default function WhyMe() {
 
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
           {WHY_ME.map((w, i) => {
-            const Icon = (Icons[w.icon as keyof typeof Icons] as LucideIcon) || Icons.Sparkle;
+            const Icon = (ICON_MAP[w.icon as keyof typeof ICON_MAP] as LucideIcon) || Sparkle;
             return (
               <motion.div
                 key={w.title}
