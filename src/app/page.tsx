@@ -22,7 +22,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import CommandMenu from "@/components/CommandMenu";
 import { BackToTop, FloatingContact } from "@/components/Floaters";
-import Loader, { useLoader } from "@/components/Loader";
+import Loader from "@/components/Loader";
 import { Toaster } from "@/components/ui/sonner";
 import { FAQ } from "@/data/portfolio";
 import { JsonLd } from "@/lib/structuredData";
@@ -39,12 +39,11 @@ const faqJsonLd = {
 
 export default function Home() {
   const [cmdOpen, setCmdOpen] = useState(false);
-  const loaded = useLoader(150);
 
   return (
     <div className="App noise">
       <JsonLd data={faqJsonLd} />
-      <Loader done={loaded} />
+      <Loader />
       <SmoothScroll>
         <CustomCursor />
         <ScrollProgress />

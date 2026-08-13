@@ -200,6 +200,26 @@ code, .mono {
 /* Reveal mask for hero */
 .reveal-mask { overflow: hidden; display: block; }
 
+/* Splash loader: pure CSS timing so it never waits on JS hydration to
+   reveal the page underneath (see Loader.tsx). */
+@keyframes loader-fade {
+  0% { opacity: 1; visibility: visible; }
+  65% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; }
+}
+.loader-overlay {
+  animation: loader-fade 800ms ease forwards;
+  pointer-events: none;
+}
+@keyframes loader-bar-fill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.loader-bar {
+  transform: scaleX(0);
+  animation: loader-bar-fill 500ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
 /* Noise overlay */
 .noise::before {
   content: '';
