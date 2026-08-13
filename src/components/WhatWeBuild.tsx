@@ -10,7 +10,7 @@ export default function WhatWeBuild() {
     <section className="relative py-28 md:py-40" data-testid="what-we-build-section">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="max-w-3xl mb-16">
-          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">What I build</span>
+          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">What I build</span>
           <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
             One partner for every kind<br />
             <span className="text-gradient-indigo-cyan">of digital product.</span>

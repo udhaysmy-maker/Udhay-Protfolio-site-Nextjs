@@ -112,14 +112,14 @@ export default function Hero() {
           ].map((s) => (
             <div key={s.v}>
               <div className="text-2xl md:text-3xl font-medium tighter text-white">{s.k}</div>
-              <div className="text-[11px] mono uppercase tracking-[0.2em] text-zinc-500 mt-1">{s.v}</div>
+              <div className="text-[11px] mono uppercase tracking-[0.2em] text-zinc-400 mt-1">{s.v}</div>
             </div>
           ))}
         </motion.div>
       </motion.div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-zinc-500">
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-zinc-400">
         <span className="text-[10px] mono uppercase tracking-[0.3em]">Scroll</span>
         <motion.div
           animate={{ y: [0, 8, 0] }}

@@ -100,7 +100,7 @@ export default function ProductShowcase() {
               <span className="relative w-1.5 h-1.5 rounded-full bg-emerald-400">
                 <span className="absolute inset-0 rounded-full pulse-dot" />
               </span>
-              <span className="text-[10px] mono uppercase tracking-[0.18em] text-zinc-500">Live</span>
+              <span className="text-[10px] mono uppercase tracking-[0.18em] text-zinc-400">Live</span>
             </div>
           </div>
 
@@ -136,7 +136,8 @@ export default function ProductShowcase() {
                             fill
                             sizes="(max-width: 1024px) 0px, 640px"
                             className="object-contain object-center p-4 md:p-6 transition-transform duration-700 group-hover/body:scale-[1.02]"
-                            loading="lazy"
+                            priority={index === 0}
+                            loading={index === 0 ? undefined : "lazy"}
                           />
                         </div>
                         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-black/10" />

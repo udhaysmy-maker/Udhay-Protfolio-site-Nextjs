@@ -9,7 +9,7 @@ export default function Faq() {
     <section id="faq" className="relative py-28 md:py-36" data-testid="faq-section">
       <div className="max-w-4xl mx-auto px-6 md:px-10">
         <div className="mb-14">
-          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">FAQ</span>
+          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">FAQ</span>
           <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
             Answers before you ask.
           </h2>

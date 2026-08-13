@@ -7,10 +7,10 @@ export default function TrustBar() {
   return (
     <section className="relative border-y border-white/[0.06] py-10 md:py-14 bg-black/40" data-testid="trust-bar">
       <div className="max-w-7xl mx-auto px-6 md:px-10 mb-6 flex items-center justify-between">
-        <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">
+        <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">
           Stack — battle-tested in production
         </span>
-        <span className="hidden md:inline text-[10px] mono uppercase tracking-[0.28em] text-zinc-600">
+        <span className="hidden md:inline text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">
           [ 14+ technologies · shipped ]
         </span>
       </div>

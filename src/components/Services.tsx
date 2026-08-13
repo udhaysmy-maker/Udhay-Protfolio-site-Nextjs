@@ -12,7 +12,7 @@ export default function Services() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="flex items-end justify-between flex-wrap gap-6 mb-16">
           <div className="max-w-3xl">
-            <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">Services</span>
+            <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">Services</span>
             <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
               Full-spectrum engineering,<br />
               <span className="text-zinc-500">one focused partner.</span>
@@ -49,7 +49,7 @@ export default function Services() {
                     <p className="mt-2 text-sm text-zinc-400 leading-relaxed">{s.desc}</p>
                   </div>
                 </div>
-                <div className="relative mt-6 flex items-center justify-between text-[10px] mono uppercase tracking-[0.24em] text-zinc-600 group-hover:text-zinc-400 transition-colors">
+                <div className="relative mt-6 flex items-center justify-between text-[10px] mono uppercase tracking-[0.24em] text-zinc-400 group-hover:text-white transition-colors">
                   <span>Service · {String(i + 1).padStart(2, "0")}</span>
                   <Icons.ArrowUpRight size={13} strokeWidth={1.6} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                 </div>

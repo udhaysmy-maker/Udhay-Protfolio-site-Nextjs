@@ -74,7 +74,7 @@ function ProjectCard({ p, i }: { p: Project; i: number }) {
       {/* Text */}
       <div className={p.imageFit === "contain" ? "lg:col-span-7" : "lg:col-span-5"}>
         <div className="flex items-baseline gap-4 mb-4">
-          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">
+          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">
             Case {String(i + 1).padStart(2, "0")}
           </span>
           <div className="flex-1 h-px bg-white/10" />
@@ -107,7 +107,7 @@ function ProjectCard({ p, i }: { p: Project; i: number }) {
           {p.impact.map((m) => (
             <div key={m.v} className="glass rounded-xl px-3 py-3">
               <div className="text-lg md:text-xl font-medium tighter text-white">{m.k}</div>
-              <div className="text-[10px] mono uppercase tracking-[0.2em] text-zinc-500 mt-1">{m.v}</div>
+              <div className="text-[10px] mono uppercase tracking-[0.2em] text-zinc-400 mt-1">{m.v}</div>
             </div>
           ))}
         </div>
@@ -147,7 +147,7 @@ export default function FeaturedProjects() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="flex items-end justify-between flex-wrap gap-6 mb-16 md:mb-24">
           <div>
-            <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">Selected work · 2022 — 2025</span>
+            <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">Selected work · 2022 — 2025</span>
             <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
               Case studies, not screenshots.
             </h2>
@@ -208,7 +208,7 @@ export default function FeaturedProjects() {
                   <ChevronDown size={16} strokeWidth={2} />
                 </motion.span>
               </motion.button>
-              <span className="mt-4 text-[11px] mono uppercase tracking-[0.2em] text-zinc-600">
+              <span className="mt-4 text-[11px] mono uppercase tracking-[0.2em] text-zinc-400">
                 Karpi LMS, Mitróo, Simple Billing &amp; more
               </span>
             </motion.div>

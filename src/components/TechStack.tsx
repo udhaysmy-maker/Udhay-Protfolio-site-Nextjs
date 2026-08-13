@@ -13,13 +13,13 @@ export default function TechStack() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="flex items-end justify-between flex-wrap gap-6 mb-14">
           <div className="max-w-2xl">
-            <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">Stack — battle-tested</span>
+            <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">Stack — battle-tested</span>
             <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
               Tools I reach for<br />
               <span className="text-zinc-500">without hesitation.</span>
             </h2>
           </div>
-          <div className="text-sm text-zinc-500 mono">Hover a category to spotlight.</div>
+          <div className="text-sm text-zinc-400 mono">Hover a category to spotlight.</div>
         </div>
 
         <div
@@ -39,7 +39,7 @@ export default function TechStack() {
               >
                 <div className="flex items-baseline justify-between mb-5">
                   <h3 className="text-lg font-medium text-white">{cat}</h3>
-                  <span className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-500">
+                  <span className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-400">
                     {TECH_STACK[cat].length} tools
                   </span>
                 </div>

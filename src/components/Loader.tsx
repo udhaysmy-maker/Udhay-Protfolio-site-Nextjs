@@ -22,7 +22,7 @@ export default function Loader({ done }: { done: boolean }) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7 }}
-              className="text-[10px] mono uppercase tracking-[0.3em] text-zinc-500"
+              className="text-[10px] mono uppercase tracking-[0.3em] text-zinc-400"
             >
               Loading portfolio
             </motion.div>

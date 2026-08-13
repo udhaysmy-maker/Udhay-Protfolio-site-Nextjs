@@ -10,7 +10,7 @@ export default function Blog() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="flex items-end justify-between flex-wrap gap-6 mb-12">
           <div>
-            <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">Field notes</span>
+            <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">Field notes</span>
             <h2 className="mt-4 text-4xl md:text-5xl font-medium tighter text-white leading-tight">
               Writing on shipping software.
             </h2>
@@ -34,7 +34,7 @@ export default function Blog() {
             >
               <div className="min-w-[64px]">
                 <div className="text-[10px] mono uppercase tracking-[0.24em] text-indigo-300">{b.cat}</div>
-                <div className="mt-2 flex items-center gap-1.5 text-[11px] text-zinc-500 mono">
+                <div className="mt-2 flex items-center gap-1.5 text-[11px] text-zinc-400 mono">
                   <Clock size={11} strokeWidth={1.5} /> {b.read}
                 </div>
               </div>
@@ -42,7 +42,7 @@ export default function Blog() {
                 <h3 className="text-xl md:text-2xl text-white font-medium tighter leading-snug group-hover:text-white">
                   {b.title}
                 </h3>
-                <div className="mt-4 text-[11px] mono uppercase tracking-[0.24em] text-zinc-500 group-hover:text-zinc-300 transition-colors flex items-center gap-2">
+                <div className="mt-4 text-[11px] mono uppercase tracking-[0.24em] text-zinc-400 group-hover:text-zinc-300 transition-colors flex items-center gap-2">
                   Read article
                   <ArrowUpRight size={13} strokeWidth={1.6} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                 </div>

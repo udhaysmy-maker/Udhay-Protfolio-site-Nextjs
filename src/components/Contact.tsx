@@ -68,7 +68,7 @@ export default function Contact() {
           transition={{ duration: 0.8 }}
           className="mb-16"
         >
-          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">Contact</span>
+          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">Contact</span>
           <h2 className="mt-4 text-4xl md:text-7xl font-medium tighter leading-[0.98] text-white max-w-4xl">
             Let's build something<br />
             <span className="text-gradient-indigo-cyan">amazing together.</span>
@@ -115,10 +115,11 @@ export default function Contact() {
               />
             </div>
             <div>
-              <label className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-500">
+              <label htmlFor="contact-message" className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-400">
                 Tell me about your project
               </label>
               <textarea
+                id="contact-message"
                 data-testid="contact-message"
                 value={form.message}
                 onChange={onChange("message")}
@@ -175,9 +176,9 @@ export default function Contact() {
             />
 
             <div className="glass rounded-2xl p-5 mt-2">
-              <div className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-500">Response window</div>
+              <div className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-400">Response window</div>
               <div className="mt-1 text-white text-lg font-medium tighter">Within 1 business day</div>
-              <div className="mt-4 text-[10px] mono uppercase tracking-[0.24em] text-zinc-500">Availability</div>
+              <div className="mt-4 text-[10px] mono uppercase tracking-[0.24em] text-zinc-400">Availability</div>
               <div className="mt-1 text-white font-medium">{BRAND.location}</div>
             </div>
           </div>
@@ -204,10 +205,11 @@ function Field({
 }) {
   return (
     <div>
-      <label className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-500">
+      <label htmlFor={testId} className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-400">
         {label}{required ? " *" : ""}
       </label>
       <input
+        id={testId}
         data-testid={testId}
         type={type}
         value={value}
@@ -232,15 +234,17 @@ function Select({
   options: string[];
   testId: string;
 }) {
+  const labelId = `${testId}-label`;
   return (
     <div>
-      <label className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-500">{label}</label>
-      <div className="mt-2 flex flex-wrap gap-2">
+      <span id={labelId} className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-400">{label}</span>
+      <div role="group" aria-labelledby={labelId} className="mt-2 flex flex-wrap gap-2">
         {options.map((o) => (
           <button
             type="button"
             key={o}
             onClick={() => onChange({ target: { value: value === o ? "" : o } })}
+            aria-pressed={value === o}
             data-testid={`${testId}-${o.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
             className={`text-xs mono px-3 py-1.5 rounded-full border transition-colors ${
               value === o
@@ -281,7 +285,7 @@ function SideCard({
         {icon}
       </div>
       <div className="flex-1">
-        <div className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-500">{label}</div>
+        <div className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-400">{label}</div>
         <div className="text-white text-[15px] mt-0.5">{value}</div>
       </div>
     </a>

@@ -13,7 +13,7 @@ export default function Process() {
     <section id="process" className="relative py-28 md:py-40" data-testid="process-section">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="max-w-3xl mb-16">
-          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">How we work</span>
+          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">How we work</span>
           <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
             Seven steps, zero surprises.
           </h2>
@@ -38,7 +38,7 @@ export default function Process() {
               <div className="absolute -left-[calc(2rem-6px)] md:-left-[calc(4rem-6px)] top-1 w-3 h-3 rounded-full bg-indigo-500 tl-node" />
               <div className="flex items-baseline gap-4 mb-3">
                 <span className="text-[11px] mono uppercase tracking-[0.28em] text-indigo-300">{p.n}</span>
-                <span className="text-[11px] mono uppercase tracking-[0.28em] text-zinc-600">Phase</span>
+                <span className="text-[11px] mono uppercase tracking-[0.28em] text-zinc-400">Phase</span>
               </div>
               <h3 className="text-2xl md:text-4xl font-medium tighter text-white">{p.title}</h3>
               <p className="mt-3 max-w-xl text-zinc-400 text-[15px] leading-relaxed">{p.desc}</p>

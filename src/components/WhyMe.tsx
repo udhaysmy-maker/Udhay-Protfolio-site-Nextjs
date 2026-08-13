@@ -10,7 +10,7 @@ export default function WhyMe() {
     <section id="why" className="relative py-28 md:py-36" data-testid="why-me-section">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="max-w-3xl mb-14">
-          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">Why founders choose me</span>
+          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">Why founders choose me</span>
           <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
             The difference is in the <span className="text-gradient-indigo-cyan">details</span>.
           </h2>

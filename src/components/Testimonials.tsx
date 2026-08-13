@@ -21,7 +21,7 @@ export default function Testimonials() {
     <section className="relative py-28 md:py-36" data-testid="testimonials-section">
       <div className="max-w-5xl mx-auto px-6 md:px-10">
         <div className="text-center mb-12">
-          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">What clients say</span>
+          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">What clients say</span>
           <h2 className="mt-4 text-4xl md:text-5xl font-medium tighter text-white leading-tight">
             Trusted by founders who ship.
           </h2>
@@ -49,7 +49,7 @@ export default function Testimonials() {
               </p>
               <div className="mt-8">
                 <div className="text-white font-medium">{TESTIMONIALS[i].name}</div>
-                <div className="text-[11px] mono uppercase tracking-[0.24em] text-zinc-500 mt-1">
+                <div className="text-[11px] mono uppercase tracking-[0.24em] text-zinc-400 mt-1">
                   {TESTIMONIALS[i].title}
                 </div>
               </div>

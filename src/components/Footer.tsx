@@ -39,7 +39,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <div className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-500 mb-4">Navigate</div>
+            <div className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-400 mb-4">Navigate</div>
             <ul className="space-y-2 text-sm">
               {NAV_LINKS.map((n) => (
                 <li key={n.href}>
@@ -57,7 +57,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <div className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-500 mb-4">Social</div>
+            <div className="text-[10px] mono uppercase tracking-[0.24em] text-zinc-400 mb-4">Social</div>
             <ul className="space-y-2 text-sm">
               <li>
                 <a href={BRAND.linkedin} target="_blank" rel="noreferrer" className="text-zinc-400 hover:text-white transition-colors inline-flex items-center gap-2" data-testid="footer-linkedin">
@@ -84,10 +84,10 @@ export default function Footer() {
         </div>
 
         <div className="mt-16 pt-8 border-t border-white/[0.06] flex items-center justify-between flex-wrap gap-4">
-          <div className="text-[11px] mono uppercase tracking-[0.24em] text-zinc-500">
+          <div className="text-[11px] mono uppercase tracking-[0.24em] text-zinc-400">
             © {new Date().getFullYear()} {BRAND.name}. All rights reserved.
           </div>
-          <div className="text-[11px] mono uppercase tracking-[0.24em] text-zinc-500">
+          <div className="text-[11px] mono uppercase tracking-[0.24em] text-zinc-400">
             Crafted with obsession · Deployed globally
           </div>
         </div>

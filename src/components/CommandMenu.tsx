@@ -49,7 +49,7 @@ export default function CommandMenu({
         <CommandGroup heading="Projects">
           {PROJECTS.map((p) => (
             <CommandItem key={p.id} onSelect={() => go("#work")} data-testid={`cmd-project-${p.id}`}>
-              {p.name} <span className="ml-auto text-xs text-zinc-500">{p.year}</span>
+              {p.name} <span className="ml-auto text-xs text-zinc-400">{p.year}</span>
             </CommandItem>
           ))}
         </CommandGroup>

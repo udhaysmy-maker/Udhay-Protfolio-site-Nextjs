@@ -10,7 +10,7 @@ export default function Industries() {
     <section id="industries" className="relative py-28 md:py-36" data-testid="industries-section">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="max-w-3xl mb-14">
-          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">Industries</span>
+          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">Industries</span>
           <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
             Built for your <span className="text-gradient-indigo-cyan">industry</span>.
           </h2>

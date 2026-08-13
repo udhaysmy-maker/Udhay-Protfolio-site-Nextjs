@@ -14,7 +14,7 @@ export default function Manifesto() {
           transition={{ duration: 0.7 }}
           className="max-w-3xl mb-20"
         >
-          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">Manifesto</span>
+          <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">Manifesto</span>
           <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
             Four rules that shape<br />
             <span className="text-gradient-huge">every product I ship.</span>
@@ -32,7 +32,7 @@ export default function Manifesto() {
               className="relative"
             >
               <div className="flex items-baseline gap-6 mb-6">
-                <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">Chapter {m.n}</span>
+                <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">Chapter {m.n}</span>
                 <div className="flex-1 h-px bg-white/10" />
                 <span className="text-[10px] mono uppercase tracking-[0.28em] text-indigo-300">{m.kicker}</span>
               </div>
