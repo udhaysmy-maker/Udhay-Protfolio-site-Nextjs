@@ -203,9 +203,9 @@ code, .mono {
 /* Splash loader: pure CSS timing so it never waits on JS hydration to
    reveal the page underneath (see Loader.tsx). */
 @keyframes loader-fade {
-  0% { opacity: 1; visibility: visible; }
-  65% { opacity: 1; visibility: visible; }
-  100% { opacity: 0; visibility: hidden; }
+  0% { opacity: 1; }
+  65% { opacity: 1; }
+  100% { opacity: 0; }
 }
 .loader-overlay {
   animation: loader-fade 800ms ease forwards;
