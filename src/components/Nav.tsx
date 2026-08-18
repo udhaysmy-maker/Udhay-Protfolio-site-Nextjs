@@ -37,7 +37,7 @@ export default function Nav({ onOpenCmd, showSearch = true }: { onOpenCmd: () =>
           </span>
           <span className="hidden sm:flex flex-col leading-tight">
             <span className="text-sm text-white font-medium tighter">{BRAND.name}</span>
-            <span className="text-[11px] text-zinc-400 mono uppercase tracking-[0.18em]">Portfolio · v1</span>
+            <span className="text-[11px] text-zinc-400 mono uppercase tracking-[0.18em]">AI Software Developer · v1</span>
           </span>
         </a>
 

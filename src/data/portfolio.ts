@@ -27,7 +27,11 @@ export const NAV_LINKS = [
 export const TECH_LOGOS = [
   "Next.js", "React", "NestJS", "Node.js", "TypeScript", "PostgreSQL",
   "Docker", "AWS", "Prisma", "Redis", "GitHub Actions", "Microservices",
-  "OpenAI", "LangChain", "Kubernetes", "Terraform", "Kafka", "MongoDB",
+  "OpenAI", "LangChain", "Kubernetes", "Render", "Cloudflare", "Kafka", 
+  "MongoDB", "MongoDB Atlas", "FastAPI", 
+  "Supabase", "Vercel", "Tailwind CSS", "Framer Motion", "Expo", "Flutter",
+  "Capacitor", "Sanity", "Terraform", "GraphQL", "REST APIs", "CI/CD",
+  ""
 ];
 
 export const MANIFESTO = [
