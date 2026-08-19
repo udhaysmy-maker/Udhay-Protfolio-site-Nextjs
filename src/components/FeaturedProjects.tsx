@@ -113,7 +113,11 @@ function ProjectCard({ p, i }: { p: Project; i: number }) {
         </div>
 
         <div className="mt-6 flex flex-wrap gap-2">
-          <a href={p.caseStudyUrl || `/work/${p.id}`} className="btn-primary text-sm" data-testid={`project-view-${p.id}`}>
+          <a
+            href={p.id === "karpi-lms" ? "#contact" : p.caseStudyUrl || `/work/${p.id}`}
+            className="btn-primary text-sm"
+            data-testid={`project-view-${p.id}`}
+          >
             Case study <ArrowUpRight size={14} strokeWidth={1.7} />
           </a>
           <a href="#contact" className="btn-secondary text-sm" data-testid={`project-demo-${p.id}`}>

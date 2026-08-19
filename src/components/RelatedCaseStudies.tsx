@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
 const ALL_CASE_STUDIES = [
-  { id: "karpi-case-study", label: "View the Karpi LMS case study" },
+  { id: "karpi-case-study", label: "View the LMS case study" },
   { id: "pb-art-academy-case-study", label: "View the PB Art Academy platform case study" },
   { id: "pb-art-academy-website-case-study", label: "Explore the PB Art Academy website case study" },
   { id: "mitroo-case-study", label: "View the Mitróo offline-first app case study" },

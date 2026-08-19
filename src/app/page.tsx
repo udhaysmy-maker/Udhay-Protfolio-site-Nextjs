@@ -23,6 +23,7 @@ import Footer from "@/components/Footer";
 import CommandMenu from "@/components/CommandMenu";
 import { BackToTop, FloatingContact } from "@/components/Floaters";
 import Loader from "@/components/Loader";
+import SpiderScrollExperience from "@/components/SpiderScrollExperience";
 import { Toaster } from "@/components/ui/sonner";
 import { FAQ } from "@/data/portfolio";
 import { JsonLd } from "@/lib/structuredData";
@@ -48,6 +49,7 @@ export default function Home() {
         <CustomCursor />
         <ScrollProgress />
         <Nav onOpenCmd={() => setCmdOpen(true)} />
+        <SpiderScrollExperience />
 
         <main>
           <Hero />

@@ -64,7 +64,7 @@ export const MANIFESTO = [
 export const PRODUCT_SHOWCASE = [
   {
     id: "showcase-karpi-lms",
-    name: "Karpi LMS",
+    name: "LMS APP",
     category: "Enterprise SaaS",
     description:
       "Multi-tenant Learning Management System with authentication, student portal, course management, payments, analytics and cloud deployment.",
@@ -73,8 +73,8 @@ export const PRODUCT_SHOWCASE = [
     icon: "Layers",
     accent: ["#6366f1", "#22d3ee"],
     event: "New student registered",
-    image: "/case-studies/karpi/Dashboard-super-admin.png",
-    caseStudyUrl: "/work/karpi-case-study",
+    image: "",
+    caseStudyUrl: "#contact",
   },
   {
     id: "showcase-pb-art-academy",
@@ -171,7 +171,7 @@ export const WHAT_WE_BUILD = [
 export const PROJECTS = [
   {
     id: "karpi-lms",
-    name: "Karpi LMS",
+    name: "Learning Management System",
     tag: "Multi-Tenant SaaS · Education",
     year: "2026",
     caseStudyUrl: "/work/karpi-case-study",
