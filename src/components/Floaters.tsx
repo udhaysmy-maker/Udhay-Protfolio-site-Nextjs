@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowUp, MessageSquare } from "lucide-react";
+import { ArrowUp, CalendarClock } from "lucide-react";
 import { BRAND } from "@/data/portfolio";
 
 export function BackToTop() {
@@ -34,7 +34,7 @@ export function BackToTop() {
 export function FloatingContact() {
   return (
     <a
-      href={BRAND.whatsapp}
+      href={BRAND.calendly}
       target="_blank"
       rel="noreferrer"
       className="fixed bottom-6 left-6 z-40 glass rounded-full pl-3 pr-4 py-2.5 flex items-center gap-2 hover:bg-white/[0.06] transition-colors group"
@@ -43,8 +43,8 @@ export function FloatingContact() {
       <span className="relative w-2 h-2 rounded-full bg-emerald-400">
         <span className="absolute inset-0 rounded-full pulse-dot" />
       </span>
-      <MessageSquare size={13} strokeWidth={1.7} className="text-zinc-300" />
-      <span className="text-xs text-zinc-200">Chat</span>
+      <CalendarClock size={13} strokeWidth={1.7} className="text-zinc-300" />
+      <span className="text-xs text-zinc-200">Book a call</span>
     </a>
   );
 }

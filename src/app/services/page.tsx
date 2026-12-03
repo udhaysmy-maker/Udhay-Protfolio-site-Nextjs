@@ -4,12 +4,12 @@ import { JsonLd } from "@/lib/structuredData";
 import ServicesPageClient from "./ServicesPageClient";
 
 const description =
-  "Full-service software development: business websites, ecommerce, web applications (CRM/ERP/HRMS), mobile apps, AI solutions, cloud & DevOps, and SaaS platforms — for startups, businesses, schools and enterprises.";
+  "Professional business websites, custom software, landing pages, AI-powered solutions and education platforms for Indian businesses — built to grow with you.";
 const ogDescription =
-  "Every kind of software, one partner: websites, web apps, mobile apps, AI solutions, cloud & DevOps, SaaS platforms.";
+  "Business websites, custom software, AI solutions and education platforms — one partner from idea to launch.";
 
 export const metadata: Metadata = {
-  title: "Services — Websites, Apps, AI & SaaS Development",
+  title: "Services — Websites, Software, AI & Education Platforms",
   description,
   alternates: { canonical: "/services" },
   openGraph: {
@@ -25,6 +25,27 @@ export const metadata: Metadata = {
   },
 };
 
+const servicesJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Software Development Services",
+  description,
+  url: `${BRAND.url}/services`,
+  numberOfItems: SERVICE_CATEGORIES.length,
+  itemListElement: SERVICE_CATEGORIES.map((s, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    item: {
+      "@type": "Service",
+      name: s.category,
+      description: s.blurb,
+      provider: { "@id": `${BRAND.url}/#person` },
+      url: `${BRAND.url}/services`,
+      areaServed: "India",
+    },
+  })),
+};
+
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -37,6 +58,7 @@ const breadcrumbJsonLd = {
 export default function ServicesPage() {
   return (
     <>
+      <JsonLd data={servicesJsonLd} />
       <JsonLd data={breadcrumbJsonLd} />
       <ServicesPageClient categories={SERVICE_CATEGORIES} />
     </>

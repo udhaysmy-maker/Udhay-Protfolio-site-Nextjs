@@ -32,6 +32,7 @@ const jsonLd = caseStudyJsonLd({
   path: "/work/artistry-by-mridhula-case-study",
   image: project?.image ?? "/case-studies/artistry-by-mridhula/hero.png",
   tech: project?.stack,
+  datePublished: "2026-08-12",
 });
 
 export default function ArtistryByMridhulaCaseStudyPage() {

@@ -6,7 +6,6 @@ import { ScrollProgress, CustomCursor } from "@/components/Chrome";
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import WhatWeBuild from "@/components/WhatWeBuild";
-import TrustBar from "@/components/TrustBar";
 import Manifesto from "@/components/Manifesto";
 import FeaturedProjects from "@/components/FeaturedProjects";
 import Services from "@/components/Services";
@@ -25,8 +24,21 @@ import { BackToTop, FloatingContact } from "@/components/Floaters";
 import Loader from "@/components/Loader";
 import SpiderScrollExperience from "@/components/SpiderScrollExperience";
 import { Toaster } from "@/components/ui/sonner";
-import { FAQ } from "@/data/portfolio";
+import { FAQ, PROCESS } from "@/data/portfolio";
 import { JsonLd } from "@/lib/structuredData";
+
+const howToJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: "How I Deliver a Software Project",
+  description: "A 7-step process from discovery to ongoing support.",
+  step: PROCESS.map((p) => ({
+    "@type": "HowToStep",
+    position: parseInt(p.n),
+    name: p.title,
+    text: p.desc,
+  })),
+};
 
 const faqJsonLd = {
   "@context": "https://schema.org",
@@ -44,6 +56,7 @@ export default function Home() {
   return (
     <div className="App noise">
       <JsonLd data={faqJsonLd} />
+      <JsonLd data={howToJsonLd} />
       <Loader />
       <SmoothScroll>
         <CustomCursor />
@@ -54,7 +67,6 @@ export default function Home() {
         <main>
           <Hero />
           <WhatWeBuild />
-          <TrustBar />
           <Manifesto />
           <FeaturedProjects />
           <Services />

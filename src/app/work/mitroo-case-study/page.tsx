@@ -32,6 +32,7 @@ const jsonLd = caseStudyJsonLd({
   path: "/work/mitroo-case-study",
   image: project?.image ?? "/case-studies/mitroo/dashboard.jpeg",
   tech: project?.stack,
+  datePublished: "2026-08-12",
 });
 
 export default function MitrooCaseStudyPage() {

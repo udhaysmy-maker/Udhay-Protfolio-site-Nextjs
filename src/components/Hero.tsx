@@ -2,7 +2,7 @@
 
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
-import { ArrowUpRight, ArrowDown, Sparkles } from "lucide-react";
+import { ArrowUpRight, ArrowDown, Sparkles, Calendar } from "lucide-react";
 import { BRAND } from "@/data/portfolio";
 import ProductShowcase from "@/components/ProductShowcase";
 
@@ -73,7 +73,7 @@ export default function Hero() {
         </h1>
 
         <p
-          className="mt-8 max-w-2xl text-lg text-zinc-400 leading-relaxed"
+          className="mt-8 max-w-2xl lg:max-w-md text-lg text-zinc-400 leading-relaxed"
           data-testid="hero-subtitle"
         >
           {BRAND.subtitle}
@@ -85,9 +85,9 @@ export default function Hero() {
           transition={{ delay: 1.05, duration: 0.7 }}
           className="mt-10 flex flex-wrap items-center gap-4"
         >
-          <a href="#contact" className="btn-primary" data-testid="hero-cta-start-project">
-            Let's build your product
-            <ArrowUpRight size={17} strokeWidth={1.8} />
+          <a href={BRAND.calendly} target="_blank" rel="noreferrer" className="btn-primary" data-testid="hero-cta-book-call">
+            <Calendar size={16} strokeWidth={1.8} />
+            Book a free 20-min call
           </a>
           <a href="#work" className="btn-secondary" data-testid="hero-cta-view-work">
             <Sparkles size={15} strokeWidth={1.6} />
@@ -95,23 +95,14 @@ export default function Hero() {
           </a>
         </motion.div>
 
+        {/* Mobile-only showcase — desktop version is absolutely positioned on the right */}
         <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.4, duration: 0.8 }}
-          className="mt-16 md:mt-24 grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-3xl"
+          className="mt-10 lg:hidden"
         >
-          {[
-            { k: "15+", v: "Solutions Built" },
-            { k: "4 yrs", v: "Experience" },
-            { k: "AWS Cloud", v: "EC2 • S3 • CloudWatch" },
-            { k: "100%", v: "Production Ready" },
-          ].map((s) => (
-            <div key={s.v}>
-              <div className="text-2xl md:text-3xl font-medium tighter text-white">{s.k}</div>
-              <div className="text-[11px] mono uppercase tracking-[0.2em] text-zinc-400 mt-1">{s.v}</div>
-            </div>
-          ))}
+          <ProductShowcase />
         </motion.div>
       </motion.div>
 

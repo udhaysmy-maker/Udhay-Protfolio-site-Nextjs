@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import { BRAND } from "@/data/portfolio";
+import { BRAND, SERVICES, TESTIMONIALS } from "@/data/portfolio";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -95,6 +95,10 @@ const jsonLd = {
       description: BRAND.subtitle,
       publisher: { "@id": `${BRAND.url}/#person` },
       inLanguage: "en-US",
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["h1", "[data-testid=\"hero-subtitle\"]"],
+      },
     },
     {
       "@type": "ProfessionalService",
@@ -121,6 +125,51 @@ const jsonLd = {
         "SaaS Development",
         "LMS Development",
       ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Software Development Services",
+        itemListElement: SERVICES.map((s) => ({
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: s.name,
+            description: s.desc,
+          },
+        })),
+      },
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          contactType: "sales",
+          email: BRAND.email,
+          url: BRAND.url,
+          availableLanguage: "English",
+        },
+        {
+          "@type": "ContactPoint",
+          contactType: "customer support",
+          url: BRAND.whatsapp,
+          availableLanguage: "English",
+        },
+        {
+          "@type": "ContactPoint",
+          contactType: "sales",
+          url: BRAND.calendly,
+          availableLanguage: "English",
+        },
+      ],
+      review: TESTIMONIALS.map((t) => ({
+        "@type": "Review",
+        author: { "@type": "Person", name: t.name, jobTitle: t.title },
+        reviewBody: t.quote,
+        reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+      })),
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "5",
+        reviewCount: String(TESTIMONIALS.length),
+        bestRating: "5",
+      },
     },
     {
       "@type": "Person",
@@ -128,8 +177,18 @@ const jsonLd = {
       name: BRAND.name,
       url: BRAND.url,
       jobTitle: BRAND.roles.join(" · "),
+      description: `${BRAND.name} is a full-stack AI software engineer and cloud architect building business websites, web applications, mobile apps and production-ready AI systems for startups, schools and enterprises worldwide.`,
+      image: `${BRAND.url}/opengraph-image`,
       sameAs: [BRAND.linkedin, BRAND.github],
       worksFor: { "@id": `${BRAND.url}/#business` },
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${BRAND.url}/#profilepage`,
+      url: BRAND.url,
+      mainEntity: { "@id": `${BRAND.url}/#person` },
+      about: { "@id": `${BRAND.url}/#person` },
+      inLanguage: "en-US",
     },
   ],
 };

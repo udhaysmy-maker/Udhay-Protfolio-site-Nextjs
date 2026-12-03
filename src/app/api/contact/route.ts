@@ -3,6 +3,16 @@ import { z } from "zod";
 import { Resend } from "resend";
 import { BRAND } from "@/data/portfolio";
 
+function normalizeIndianPhone(raw: string): string | null {
+  let v = raw.replace(/[\s\-]/g, "");
+  if (v.startsWith("+91")) v = v.slice(3);
+  else if (v.startsWith("91") && v.length === 12) v = v.slice(2);
+  if (!/^\d{10}$/.test(v)) return null;
+  if (!/^[6-9]/.test(v)) return null;
+  if (/^(\d)\1{9}$/.test(v)) return null;
+  return v;
+}
+
 const ContactSubmissionCreate = z.object({
   name: z.string().min(1).max(120),
   email: z
@@ -12,6 +22,13 @@ const ContactSubmissionCreate = z.object({
     .refine((v) => v.includes("@") && v.split("@").pop()!.includes("."), {
       message: "Invalid email address",
     }),
+  phone: z
+    .string()
+    .max(20)
+    .refine((v) => normalizeIndianPhone(v) !== null, {
+      message: "Please enter a valid 10-digit Indian mobile number.",
+    })
+    .transform((v) => normalizeIndianPhone(v) as string),
   company: z.string().max(160).optional().nullable(),
   budget: z.string().max(60).optional().nullable(),
   project_type: z.string().max(80).optional().nullable(),
@@ -101,6 +118,7 @@ async function sendEnquiryEmail(data: z.infer<typeof ContactSubmissionCreate>) {
   const resend = new Resend(apiKey);
 
   const details: [string, string | null | undefined][] = [
+    ["Phone / WhatsApp", data.phone],
     ["Company", data.company],
     ["Project type", data.project_type],
     ["Budget", data.budget],

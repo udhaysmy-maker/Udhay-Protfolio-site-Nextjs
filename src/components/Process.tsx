@@ -15,8 +15,12 @@ export default function Process() {
         <div className="max-w-3xl mb-16">
           <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">How we work</span>
           <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
-            Seven steps, zero surprises.
+            A clear process.<br />
+            <span className="text-gradient-indigo-cyan">From idea to launch.</span>
           </h2>
+          <p className="mt-5 text-lg text-zinc-400 leading-relaxed max-w-xl">
+            No guesswork or unnecessary complexity. Just a transparent process that keeps you informed at every stage.
+          </p>
         </div>
 
         <div ref={ref} className="relative pl-8 md:pl-16">

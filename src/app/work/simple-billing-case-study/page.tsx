@@ -32,6 +32,7 @@ const jsonLd = caseStudyJsonLd({
   path: "/work/simple-billing-case-study",
   image: project?.image ?? "/case-studies/simple-billing/home-dashboard.jpeg",
   tech: project?.stack,
+  datePublished: "2026-08-12",
 });
 
 export default function SimpleBillingCaseStudyPage() {

@@ -16,8 +16,8 @@ export default function Manifesto() {
         >
           <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-400">Manifesto</span>
           <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
-            Four rules that shape<br />
-            <span className="text-gradient-huge">every product I ship.</span>
+            Four principles behind<br />
+            <span className="text-gradient-huge">every solution I build.</span>
           </h2>
         </motion.div>
 

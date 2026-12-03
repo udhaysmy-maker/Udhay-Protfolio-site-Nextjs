@@ -32,6 +32,7 @@ const jsonLd = caseStudyJsonLd({
   path: "/work/pb-art-academy-case-study",
   image: project?.image ?? "/case-studies/pb-art-academy/dashboard-kpi-overview.png",
   tech: project?.stack,
+  datePublished: "2026-08-12",
 });
 
 export default function PBArtAcademyCaseStudyPage() {

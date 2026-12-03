@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { CommandDialog, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList, CommandSeparator } from "@/components/ui/command";
 import { NAV_LINKS, PROJECTS, BRAND } from "@/data/portfolio";
-import { ArrowUpRight, Mail, Github, Linkedin, MessageCircle, Calendar, Download } from "lucide-react";
+import { ArrowUpRight, Mail, Github, Linkedin, MessageCircle, Calendar } from "lucide-react";
 
 export default function CommandMenu({
   open,
@@ -60,7 +60,6 @@ export default function CommandMenu({
           <CommandItem onSelect={() => go(BRAND.github)}><Github className="mr-2" size={14} /> GitHub</CommandItem>
           <CommandItem onSelect={() => go(BRAND.whatsapp)}><MessageCircle className="mr-2" size={14} /> WhatsApp</CommandItem>
           <CommandItem onSelect={() => go(BRAND.calendly)}><Calendar className="mr-2" size={14} /> Book Calendly</CommandItem>
-          <CommandItem onSelect={() => go(BRAND.resume)}><Download className="mr-2" size={14} /> Download Resume</CommandItem>
         </CommandGroup>
       </CommandList>
     </CommandDialog>

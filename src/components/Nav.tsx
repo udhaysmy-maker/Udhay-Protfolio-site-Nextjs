@@ -13,6 +13,8 @@ export default function Nav({ onOpenCmd, showSearch = true }: { onOpenCmd: () =>
   const pathname = usePathname();
   const isHome = pathname === "/";
   const resolveHref = (href: string) => (href.startsWith("#") && !isHome ? `/${href}` : href);
+  const isActive = (href: string) =>
+    href.startsWith("/") && (pathname === href || pathname.startsWith(href + "/"));
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -47,7 +49,11 @@ export default function Nav({ onOpenCmd, showSearch = true }: { onOpenCmd: () =>
               key={l.href}
               href={resolveHref(l.href)}
               data-testid={`nav-link-${l.label.toLowerCase()}`}
-              className="px-4 py-1.5 rounded-full text-sm text-zinc-300 hover:text-white hover:bg-white/[0.05] transition-colors"
+              className={`px-4 py-1.5 rounded-full text-sm transition-colors ${
+                isActive(l.href)
+                  ? "text-white bg-white/[0.08]"
+                  : "text-zinc-300 hover:text-white hover:bg-white/[0.05]"
+              }`}
             >
               {l.label}
             </a>
@@ -97,7 +103,9 @@ export default function Nav({ onOpenCmd, showSearch = true }: { onOpenCmd: () =>
                   key={l.href}
                   href={resolveHref(l.href)}
                   onClick={() => setOpen(false)}
-                  className="py-2 text-zinc-300 hover:text-white text-sm"
+                  className={`py-2 text-sm transition-colors ${
+                    isActive(l.href) ? "text-white" : "text-zinc-300 hover:text-white"
+                  }`}
                   data-testid={`nav-mobile-${l.label.toLowerCase()}`}
                 >
                   {l.label}

@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import Image from "next/image";
 import { ArrowUpRight, Github, Linkedin, MessageCircle, Mail } from "lucide-react";
+import Link from "next/link";
 import { BRAND, NAV_LINKS } from "@/data/portfolio";
 
 export default function Footer() {
@@ -49,9 +50,14 @@ export default function Footer() {
                 </li>
               ))}
               <li>
-                <a href="/services" className="text-zinc-400 hover:text-white transition-colors" data-testid="footer-nav-all-services">
+                <Link href="/services" className="text-zinc-400 hover:text-white transition-colors" data-testid="footer-nav-all-services">
                   All Services
-                </a>
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog" className="text-zinc-400 hover:text-white transition-colors" data-testid="footer-nav-blog">
+                  Blog
+                </Link>
               </li>
             </ul>
           </div>

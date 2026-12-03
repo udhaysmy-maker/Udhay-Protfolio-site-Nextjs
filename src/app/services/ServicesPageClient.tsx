@@ -33,12 +33,11 @@ export default function ServicesPageClient({ categories }: { categories: Service
             <div className="mt-8 max-w-3xl">
               <span className="text-[10px] mono uppercase tracking-[0.28em] text-zinc-500">Services</span>
               <h1 className="mt-4 text-4xl md:text-7xl font-medium tighter leading-[0.98] text-white">
-                Every kind of software,<br />
-                <span className="text-gradient-indigo-cyan">one partner.</span>
+                Digital solutions for every<br />
+                <span className="text-gradient-indigo-cyan">stage of your business.</span>
               </h1>
               <p className="mt-6 text-lg text-zinc-400 max-w-2xl leading-relaxed">
-                From a first business website to enterprise-grade SaaS — websites, web applications, mobile apps, AI
-                solutions, cloud infrastructure and SaaS platforms, built and supported end to end.
+                From professional business websites to custom software, education platforms and AI-powered solutions — built around your goals and designed to grow with you.
               </p>
             </div>
           </div>

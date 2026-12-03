@@ -13,6 +13,9 @@ export default function Faq() {
           <h2 className="mt-4 text-4xl md:text-6xl font-medium tighter leading-[1.02] text-white">
             Answers before you ask.
           </h2>
+          <p className="mt-5 text-lg text-zinc-400 leading-relaxed">
+            Everything you need to know before we start building something together.
+          </p>
         </div>
 
         <motion.div
